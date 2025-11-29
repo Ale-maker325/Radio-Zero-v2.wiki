@@ -13,16 +13,16 @@
 ## 📁 Прошивка предварительно собранной прошивки *.bin
 
 1. Прейдите по [ссылке](https://github.com/Ale-maker325/Radio-Zero-v2/blob/master/Meshtastic/firmware/E32_400M33S_beta_version/), чтобы скачать собранную **firmware.factory.bin** стабильную версию прошивки для платы
-2. Прошейте в программе [**Flash Download Tool**](https://docs.espressif.com/projects/esp-test-tools/en/latest/esp32/production_stage/tools/flash_download_tool.html), выбрав контроллер **ESP32S3**, и файл: **firmware.factory.bin** как показано на [рисунке](https://github.com/Ale-maker325/Radio-Zero-v2/blob/master/Meshtastic/firmware/firmware_boot.jpg):
- 3 Переведите плату в режим прошивки при помощи кнопок **BOOT/RESET**
- 4 Перед загрузкой прошивки не забудьте выполнить **ERASE** , дождитесь его окончания и после прошейте прошивку: **START**
+2. Прошейте в программе [**Flash Download Tool**](https://docs.espressif.com/projects/esp-test-tools/en/latest/esp32/production_stage/tools/flash_download_tool.html), выбрав контроллер **ESP32S3**, и файл: **firmware.factory.bin** как показано на [рисунке](https://github.com/Ale-maker325/Radio-Zero-v2/blob/master/Meshtastic/firmware/firmware_boot.jpg)
+3. Переведите плату в режим прошивки при помощи кнопок **BOOT/RESET**
+4. Перед загрузкой прошивки не забудьте выполнить **ERASE** , дождитесь его окончания и после прошейте прошивку: **START**
 
-> * Также в репозитории имеется [прошивка версии альфа]
 ---
 
 ## 📦 Самостоятельная сборка прошивки платы в Visual Studio Code
 
 Meshtastic использует [PlatformIO](https://platformio.org/) — кроссплатформенную среду разработки для микроконтроллеров.
+
 🔗 Источники
 https://meshtastic.org/docs/development/firmware/build/
 
@@ -47,8 +47,10 @@ https://meshtastic.org/docs/development/firmware/build/
 
 ## 📁 Добавление платы Mesh_Zero v2
 
-1.  Создайте каталог для платы в папке **variants** : **E32_400_MESH_V2**
-2. Скопируйте файлы конфигурации из [**папки Meshtastic**](https://github.com/Ale-maker325/Radio-Zero-v2/blob/master/Meshtastic/)
+1. Создайте папку для платы в каталоге **variants** : **E32_400_MESH_V2**
+> Вы можете назвать папку как угодно по-своему, но в таком случае в файле [**platformio.ini**](https://github.com/Ale-maker325/Radio-Zero-v2/blob/master/Meshtastic/platformio.ini) вам придётся скорректировать некоторые строки с упоминанием **E32_400_MESH_V2** на такое же название
+
+2. Скопируйте файлы конфигурации из [**папки Meshtastic**](https://github.com/Ale-maker325/Radio-Zero-v2/blob/master/Meshtastic/) в свою созданную папку
 
    - variant.h
    - platformio.ini
