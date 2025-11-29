@@ -19,6 +19,17 @@
 
 ---
 
+## 📁 Определения в прошивке
+
+1. Пины подключения дисплея OLED SSD1306 0.96
+
+     - SDA - 3
+     - SCL - 5
+
+2. Остальные настройки осуществляются через [**Meshtastic Web**](https://meshtastic.org/docs/software/web-client/) либо через командную строку на компьютере [**Meshtastic CLI**](https://meshtastic.org/docs/software/python/cli/installation/), либо через приложение на телефоне
+
+---
+
 ## 📦 Самостоятельная сборка прошивки платы в Visual Studio Code
 
 Meshtastic использует [PlatformIO](https://platformio.org/) — кроссплатформенную среду разработки для микроконтроллеров.
@@ -84,17 +95,3 @@ https://meshtastic.org/docs/development/firmware/build/
 2. Для того, чтобы мощность была более 10, необходимо редактировать код проекта. Для этого зайдите прочитайте [**инструкцию**](https://wikimesh.in.ua/uk/%D0%BD%D0%B0%D0%BB%D0%B0%D1%88%D1%82%D1%83%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F/%D0%97%D0%B1%D1%96%D0%BB%D1%8C%D1%88%D0%B5%D0%BD%D0%BD%D1%8F_%D0%BF%D0%BE%D1%82%D1%83%D0%B6%D0%BD%D0%BE%D1%81%D1%82%D1%96).
 4. Настройка мощности **1** не работает с данным передатчиком. Минимальная мощность: **2 (250mW)**
 ---
-
-## 📁 Определения в прошивке
-
-1. Пины подключения дисплея OLED SSD1306 0.96
-
-     - SDA - 12
-     - SCL - 13
-
-2. Дополнительный I2C
-
-     - SDA1 - 17
-     - SCL1 - 18 
-
-3. Остальные настройки осуществляются через [**Meshtastic Web**](https://meshtastic.org/docs/software/web-client/) либо через командную строку на компьютере [**Meshtastic CLI**](https://meshtastic.org/docs/software/python/cli/installation/), либо через приложение на телефоне
