@@ -12,7 +12,7 @@
 - [Питание и стабилизация](https://github.com/Ale-maker325/Radio-Zero-v2/wiki/Power-management)  
   Источники питания (USB, внешний вход 7–28 В), понижающие стабилизаторы, структура питания.
 
-- 🔧 [Настройка и использование](https://github.com/Ale-maker325/Radio-Zero-v2/wiki/Configure-and-use)
+- [Настройка и использование](https://github.com/Ale-maker325/Radio-Zero-v2/wiki/Configure-and-use)
 
 ---
 
