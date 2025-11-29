@@ -6,12 +6,7 @@
 
 ## 🖼️ Общий вид с подписями
 
-<p align="center">
-<img src="https://raw.githubusercontent.com/Ale-maker325/ESP32_S3_33_433MHz_SX1278/master/FOTO/1742917684166.jpg" width="45%"/>
-<img src="https://raw.githubusercontent.com/Ale-maker325/ESP32_S3_33_433MHz_SX1278/master/FOTO/1742917684167.jpg" width="45%"/>
-</p>
-
-
+<img src="https://raw.githubusercontent.com/Ale-maker325/Radio-Zero-v2/master/FOTO/Pinout_2.jpg" width="100%"/>
 ---
 
 ## 🧩 Назначение выводов ESP32 (основные)
