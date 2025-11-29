@@ -4,14 +4,15 @@
 ---
 ## 📚 Содержание
 
-- [Описание пинов](https://github.com/Ale-maker325/Radio-Zero-v2/wiki/Pinout)
-- [Питание](https://github.com/Ale-maker325/Radio-Zero-v2/wiki/Power-management)  
-- [Настройка и использование](https://github.com/Ale-maker325/Radio-Zero-v2/wiki/Configure-and-use)
+- [📌 Описание пинов](https://github.com/Ale-maker325/Radio-Zero-v2/wiki/Pinout)
+- [⚡ Питание](https://github.com/Ale-maker325/Radio-Zero-v2/wiki/Power-management)
+- [🔧 Настройка и использование](https://github.com/Ale-maker325/Radio-Zero-v2/wiki/Firmware-examples)
+- [📡 Meshtastic](https://github.com/Ale-maker325/Radio-Zero-v2/wiki/Meshtastic)
 
 ---
 ## 💬 Обратная связь
 
-- Репозиторий: [Radio-Zero-v2](https://github.com/Ale-maker325/Radio-Zero-v2)
+- Репозиторий: [🏠 Главная](https://github.com/Ale-maker325/Radio-Zero-v2/wiki)
 ---
 > 📌 Эта документация находится в стадии разработки.
 
