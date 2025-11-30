@@ -65,6 +65,7 @@ https://meshtastic.org/docs/development/firmware/build/
 
    - variant.h
    - platformio.ini
+   - pins_arduino.h
 
 Вставьте их в созданную папку **E32_400_MESH_V2** ,после этого перезапустить Visual Studio Code
 
