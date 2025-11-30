@@ -7,7 +7,8 @@
 - [⚡ Питание](https://github.com/Ale-maker325/Radio-Zero-v2/wiki/Power-management)
 - [🔧 Настройка и использование](https://github.com/Ale-maker325/Radio-Zero-v2/wiki/Firmware-examples)
 - [📡 Meshtastic](https://github.com/Ale-maker325/Radio-Zero-v2/wiki/Meshtastic)
-
+---
+<img src="https://raw.githubusercontent.com/Ale-maker325/Radio-Zero-v2/master/FOTO/Mesh_Zero_full.jpg" width="100%"/>
 ---
 ## 💬 Обратная связь
 
