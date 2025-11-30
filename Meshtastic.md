@@ -6,7 +6,7 @@
 
 ## 📷 Внешний вид
 
-<img src="https://raw.githubusercontent.com/Ale-maker325/ESP32_S3_33_433MHz_SX1278/master/FOTO/1755444562436.jpg" width="500"/>
+<img src="https://raw.githubusercontent.com/Ale-maker325/Radio-Zero-v2/master/FOTO/Mesh_Zero v2.jpg" width="100%"/>
 
 ---
 
