@@ -12,7 +12,7 @@
 
 ## 📁 Прошивка предварительно собранной прошивки *.bin
 
-1. Прейдите по [ссылке](https://github.com/Ale-maker325/Radio-Zero-v2/blob/master/Meshtastic/firmware/E32_400M33S_beta_version/2.7.15), чтобы скачать собранную **firmware.factory.bin** стабильную версию прошивки для платы с модемом E32-400MxxS, либо перейдите по [ссылке](https://github.com/Ale-maker325/Radio-Zero-v2/blob/master/Meshtastic/firmware/E32_400M33S_beta_version/2.7.15), чтобы скачать собранную прошивку для платы с модемом E32-400MxxS
+1. Прейдите по [ссылке](https://github.com/Ale-maker325/Radio-Zero-v2/blob/master/Meshtastic/firmware/E32_400M33S_beta_version/2.7.15), чтобы скачать собранную **firmware.factory.bin** стабильную версию прошивки 2.7.15 для платы с модемом **E32**, либо перейдите по [ссылке](https://github.com/Ale-maker325/Radio-Zero-v2/blob/master/Meshtastic/firmware/E22_400M30S_beta_version/v_2.7.15), чтобы скачать собранную прошивку для платы с модемом **E22**
 2. Прошейте в программе [**Flash Download Tool**](https://docs.espressif.com/projects/esp-test-tools/en/latest/esp32/production_stage/tools/flash_download_tool.html), выбрав контроллер **ESP32S3**, и файл: **firmware.factory.bin** как показано на [рисунке](https://github.com/Ale-maker325/Radio-Zero-v2/blob/master/Meshtastic/firmware/firmware_boot.jpg)
 3. Переведите плату в режим прошивки при помощи кнопок **BOOT/RESET**
 4. Перед загрузкой прошивки не забудьте выполнить **ERASE** , дождитесь его окончания и после прошейте прошивку: **START**
