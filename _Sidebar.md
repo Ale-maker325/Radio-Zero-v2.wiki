@@ -5,7 +5,7 @@
 - [⚡ Питание и стабилизация](https://github.com/Ale-maker325/Radio-Zero-v2/wiki/Power-management)
 - [🔧 Настройка и использование](https://github.com/Ale-maker325/Radio-Zero-v2/wiki/Firmware-examples)
 - [📡 Meshtastic](https://github.com/Ale-maker325/Radio-Zero-v2/wiki/Meshtastic)
-
+- [🔧 3D Модель](https://github.com/Ale-maker325/Radio-Zero-v2/wiki/3D Models)
 
 ---
 
