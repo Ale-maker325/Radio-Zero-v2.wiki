@@ -5,7 +5,7 @@
 - [⚡ Питание и стабилизация](https://github.com/Ale-maker325/Radio-Zero-v2/wiki/Power-management)
 - [📡 Meshtastic](https://github.com/Ale-maker325/Radio-Zero-v2/wiki/Meshtastic)
 - [🔧 3D Модель](https://github.com/Ale-maker325/Radio-Zero-v2/wiki/3D)
-- [🔧 Подключение USB клавиатуры](https://github.com/Ale-maker325/Radio-Zero-v2/wiki/Подключение USB клавиатуры)
+- [🔧 Подключение USB клавиатуры](https://github.com/Ale-maker325/Radio-Zero-v2/wiki/USB-keyboard-connecting)
 
 ---
 
