@@ -12,22 +12,33 @@
 
 ## 📁 Прошивка предварительно собранной прошивки *.bin
 
-1. Прейдите по [ссылке](https://github.com/Ale-maker325/Radio-Zero-v2/blob/master/Meshtastic/firmware/E22_400M30S_beta_version/v_2.7.26_keyboard) чтобы скачать прошивку 2.7.26 для модемов E22. Прошивка поддерживает подключение ЮСБ клавиатуры к плате с поддержкой раскладки украинского и английского языков. (обычная прошивка будет доступна позже)
-2. Прейдите по [ссылке](https://github.com/Ale-maker325/Radio-Zero-v2/blob/master/Meshtastic/firmware/E32_400M33S_beta_version/2.7.15), чтобы скачать собранную **firmware.factory.bin** стабильную версию прошивки 2.7.15 для платы с модемом **E32**, либо перейдите по [ссылке](https://github.com/Ale-maker325/Radio-Zero-v2/blob/master/Meshtastic/firmware/E22_400M30S_beta_version/v_2.7.15), чтобы скачать собранную прошивку для платы с модемом **E22**
-3. Прошейте в программе [**Flash Download Tool**](https://docs.espressif.com/projects/esp-test-tools/en/latest/esp32/production_stage/tools/flash_download_tool.html), выбрав контроллер **ESP32S3**, и файл: **firmware.factory.bin** как показано на [рисунке](https://github.com/Ale-maker325/Radio-Zero-v2/blob/master/Meshtastic/firmware/firmware_boot.jpg)
-4. Переведите плату в режим прошивки при помощи кнопок **BOOT/RESET**
-5. Перед загрузкой прошивки не забудьте выполнить **ERASE** , дождитесь его окончания и после прошейте прошивку: **START**
+1. ****Прошивка для платы на основе Ebyte E22.**** Прейдите по [ссылке](https://github.com/Ale-maker325/Radio-Zero-v2/blob/master/Meshtastic/firmware/E22_400M30S_beta_version/v_2.7.26_keyboard) чтобы скачать прошивку 2.7.26 для модемов E22. Прошивка поддерживает подключение ЮСБ клавиатуры к плате с поддержкой раскладки украинского и английского языков. (обычная прошивка будет доступна позже)
+
+3. Прошейте в программе [**Flash Download Tool**](https://docs.espressif.com/projects/esp-test-tools/en/latest/esp32/production_stage/tools/flash_download_tool.html), выбрав контроллер **ESP32S3**, и файл прошивки как показано на [примере](https://github.com/Ale-maker325/Radio-Zero-v2/blob/master/Meshtastic/firmware/firmware_boot.jpg)
+
+4. Перед загрузкой прошивки не забудьте выполнить **ERASE** , дождитесь его окончания и после прошейте прошивку: **START**.
+
+5. Переведите плату в режим прошивки при помощи кнопок **BOOT / RESET**
 
 ---
 
 ## 📁 Определения в прошивке
 
 1. Пины подключения дисплея OLED SSD1306 0.96
+```cpp
+SCL 5
+SDA 3
+```
+2. Для подключения датчиков либо клавиатуры, лучше не использовать те же пины I2C что и у дисплея. Поэтому второй линией I2C в прошивке являются контакты
+```cpp
+SCL2 42
+SDA2 41
+```
+Эти же контакты следует использовать в случае подключения клавиатуры. Если клавиатура не имеет подтягивающих резисторов, то чтобы обеспечить корректную работу линии I2C, следует припаять любой дешевый I2C датчик поддерживаемый прошивкой к этим же пинам (например BME280)
 
-     - SDA - 3
-     - SCL - 5
+3. Для подключения кнопки к пинам платы лучше всего использовать кнопку ардуино, которая имеет подтягивающие резисторы и конденсатор для гашения дребезга контактов. Либо следует отпаять кнопку ****BOOT**** на плате и припаять выводы к контактам кнопки. В противном случае возможна перезагрузка устройства.
 
-2. Остальные настройки осуществляются через [**Meshtastic Web**](https://meshtastic.org/docs/software/web-client/) либо через командную строку на компьютере [**Meshtastic CLI**](https://meshtastic.org/docs/software/python/cli/installation/), либо через приложение на телефоне
+4. Остальные настройки осуществляются через [**Meshtastic Web**](https://meshtastic.org/docs/software/web-client/) либо через командную строку на компьютере [**Meshtastic CLI**](https://meshtastic.org/docs/software/python/cli/installation/), либо через приложение на телефоне
 
 ---
 
@@ -123,3 +134,4 @@ https://meshtastic.org/docs/development/firmware/build/
 1. В стандартной прошивке Мештастик для региона **UA_433** не поддерживается установка мощности больше 10.
 2. Для того, чтобы мощность была более 10, необходимо редактировать код проекта. Для этого зайдите прочитайте [**инструкцию**](https://wikimesh.in.ua/uk/%D0%BD%D0%B0%D0%BB%D0%B0%D1%88%D1%82%D1%83%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F/%D0%97%D0%B1%D1%96%D0%BB%D1%8C%D1%88%D0%B5%D0%BD%D0%BD%D1%8F_%D0%BF%D0%BE%D1%82%D1%83%D0%B6%D0%BD%D0%BE%D1%81%D1%82%D1%96).
 ---
+***
