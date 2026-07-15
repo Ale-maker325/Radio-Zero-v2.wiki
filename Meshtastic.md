@@ -122,3 +122,5 @@ https://meshtastic.org/docs/development/firmware/build/
 > * Настройка мощности ***1*** не работает с данным передатчиком. Минимальная мощность: **2 (174 mW)**
 
 ***
+
+- 🏠 [**назад на страницу репозитория**](https://github.com/Ale-maker325/Radio-Zero-v2)
