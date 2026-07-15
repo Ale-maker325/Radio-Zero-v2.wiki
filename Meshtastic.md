@@ -12,7 +12,7 @@
 
 ## 📁 Прошивка предварительно собранной прошивки *.bin
 
-1. Прейдите по [ссылке](https://github.com/Ale-maker325/Radio-Zero-v2/blob/master/Meshtastic/firmware/E32_400M33S_beta_version/v_2.7.26_keyboard) чтобы скачать прошивку 2.7.26 для модемов E22. Прошивка поддерживает подключение ЮСБ клавиатуры к плате с поддержкой раскладки украинского и английского языков. (обычная прошивка будет доступна позже)
+1. Прейдите по [ссылке](https://github.com/Ale-maker325/Radio-Zero-v2/blob/master/Meshtastic/firmware/E22_400M30S_beta_version/v_2.7.26_keyboard) чтобы скачать прошивку 2.7.26 для модемов E22. Прошивка поддерживает подключение ЮСБ клавиатуры к плате с поддержкой раскладки украинского и английского языков. (обычная прошивка будет доступна позже)
 2. Прейдите по [ссылке](https://github.com/Ale-maker325/Radio-Zero-v2/blob/master/Meshtastic/firmware/E32_400M33S_beta_version/2.7.15), чтобы скачать собранную **firmware.factory.bin** стабильную версию прошивки 2.7.15 для платы с модемом **E32**, либо перейдите по [ссылке](https://github.com/Ale-maker325/Radio-Zero-v2/blob/master/Meshtastic/firmware/E22_400M30S_beta_version/v_2.7.15), чтобы скачать собранную прошивку для платы с модемом **E22**
 3. Прошейте в программе [**Flash Download Tool**](https://docs.espressif.com/projects/esp-test-tools/en/latest/esp32/production_stage/tools/flash_download_tool.html), выбрав контроллер **ESP32S3**, и файл: **firmware.factory.bin** как показано на [рисунке](https://github.com/Ale-maker325/Radio-Zero-v2/blob/master/Meshtastic/firmware/firmware_boot.jpg)
 4. Переведите плату в режим прошивки при помощи кнопок **BOOT/RESET**
