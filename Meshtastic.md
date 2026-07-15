@@ -49,46 +49,34 @@ Meshtastic использует [PlatformIO](https://platformio.org/) — кро
 🔗 Источники
 https://meshtastic.org/docs/development/firmware/build/
 
-### Шаги:
+Откройте папку  в Visual Studio Code и переключите репозиторий на нужную ветку разработки ПО.
 
-1. Установите PlatformIO (через Visual Studio Code или вручную).
+## 📁 Добавление платы Mesh_Zero v2 на основе модема Ebyte E22
 
-2. Клонируйте репозиторий прошивки Meshtastic:
-   ```bash
-   git clone https://github.com/meshtastic/firmware.git
-   cd firmware
-   git submodule update --init
+1. Создайте папку для платы в каталоге **variants\esp32s3** : **E22_400_MESH_V2**
+> Вы можете назвать папку как угодно по-своему, но в таком случае в файле [**platformio.ini**](https://github.com/Ale-maker325/Radio-Zero-v2/blob/master/Meshtastic/E22_400_MESH_V2/platformio.ini) вам придётся скорректировать некоторые строки с упоминанием **E22_400_MESH_V2** на такое же название как приняли вы.
 
-3. 	Обновите репозиторий:
-    ```bash
-    git pull --recurse-submodules
-
-4. 	Откройте папку  в Visual Studio Code.
-
-5. Переключите репозиторий на нужную ветку разработки ПО (например стабильная ветка 2.6.12 beta либо оставайтесь на текущей альфа версии разработки)
-
-
-## 📁 Добавление платы Mesh_Zero v2
-
-1. Создайте папку для платы в каталоге **variants** : **E32_400_MESH_V2**
-> Вы можете назвать папку как угодно по-своему, но в таком случае в файле [**platformio.ini**](https://github.com/Ale-maker325/Radio-Zero-v2/blob/master/Meshtastic/platformio.ini) вам придётся скорректировать некоторые строки с упоминанием **E32_400_MESH_V2** на такое же название
-
-2. Скопируйте файлы конфигурации из [**папки Meshtastic**](https://github.com/Ale-maker325/Radio-Zero-v2/blob/master/Meshtastic/) в свою созданную папку
-
+2. Скопируйте файлы конфигурации из [**папки Meshtastic**](https://github.com/Ale-maker325/Radio-Zero-v2/blob/master/Meshtastic/E22_400_MESH_V2/) в свою созданную папку
+```cpp
    - variant.h
    - platformio.ini
    - pins_arduino.h
-
-Вставьте их в созданную папку **E32_400_MESH_V2** ,после этого перезапустить Visual Studio Code
+```
+Вставьте их в созданную папку **E22_400_MESH_V2** ,после этого перезапустить Visual Studio Code
 
 3. Откройте палитру команд:
-   - Windows: **Ctrl+Shift+P**
-
-4. Выберите плату **E32_400_MESH_V2** в меню внизу экрана, 
+```cpp
+   Ctrl+Shift+P
+```
+4. Выберите плату **E22_400_MESH_V2** в меню внизу экрана, 
 5. Сборка:
+```cpp
     PlatformIO: Build
+```
 6. Загрузка прошивки:
+```cpp
     PlatformIO: Upload
+```
 ---
 
 
