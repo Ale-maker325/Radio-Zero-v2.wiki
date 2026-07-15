@@ -43,6 +43,4 @@ _Следует также учитывать, что клавиатура USB �
 <img src="https://raw.githubusercontent.com/Ale-maker325/Radio-Zero-v2/master/Meshtastic/USB keyboard/PHOTO/IMG_20260715_203458.jpg" width="30%"/>
 
 
-## 📁
-🔗 
-# 🛠️ 
+- 🏠 [**назад на страницу репозитория**](https://github.com/Ale-maker325/Radio-Zero-v2)
