@@ -21,7 +21,8 @@ _Следует также учитывать, что клавиатура USB �
    SDA2 41
 ```
 
-Поскольку на этих пинах и на контроллере RP2350-USB-A отсутствуют резисторы подтяжки, необходимо во избежание глюков подключить какой-либо дешевый датчик I2C. Лично я использовал датчик BME280. Это обеспечит наличие подтягивающих резисторов. 
+Поскольку на этих пинах и на контроллере RP2350-USB-A отсутствуют резисторы подтяжки, необходимо во избежание глюков подключить какой-либо дешевый датчик I2C. Лично я использовал датчик BME280. Это обеспечит наличие подтягивающих резисторов. Также вам не лишним будет обратить пристальное внимание на эту [**статью**](https://qsantos.fr/2025/11/21/fixing-the-rp2350-usb-a-not-working-as-usb-host/)
+
  - Прошивка для RP2350-USB-A находится [здесь](https://github.com/Ale-maker325/Radio-Zero-v2/blob/master/Meshtastic/USB%40keyboard/firmware)
  - Прошивку с поддержкой USB клавиатуры для платы ***Radio-Zero-v2*** найдете в описании [здесь](https://github.com/Ale-maker325/Radio-Zero-v2/wiki/Meshtastic/)
 
@@ -36,7 +37,10 @@ _Следует также учитывать, что клавиатура USB �
 
 ### 🛠️ Вид устройства и тесты
 
-
+<img src="https://raw.githubusercontent.com/Ale-maker325/Radio-Zero-v2/master/Meshtastic/USB keyboard/PHOTO/IMG_20260715_203545.jpg" width="30%"/>
+<img src="https://raw.githubusercontent.com/Ale-maker325/Radio-Zero-v2/master/Meshtastic/USB keyboard/PHOTO/IMG_20260715_203557.jpg" width="30%"/>
+<img src="https://raw.githubusercontent.com/Ale-maker325/Radio-Zero-v2/master/Meshtastic/USB keyboard/PHOTO/IMG_20260715_203516.jpg" width="30%"/>
+<img src="https://raw.githubusercontent.com/Ale-maker325/Radio-Zero-v2/master/Meshtastic/USB keyboard/PHOTO/IMG_20260715_203458.jpg" width="30%"/>
 
 
 ## 📁
