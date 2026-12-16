@@ -9,4 +9,4 @@
 
 ---
 
-- [⬅️ Назад в репозиторий](https://github.com/Ale-maker325/ESP32_S3_33_433MHz_SX1278)
+- [⬅️ Назад в репозиторий](https://github.com/Ale-maker325/Radio-Zero-v2)
